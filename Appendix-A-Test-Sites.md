@@ -1,9 +1,7 @@
 🟩 **FOREWORD**
 These are tests that are not specifically for fingerprinting purposes, which you can find in Appendix B
 
-
 ---
-
 
 🟪 **BROWSERS**
 - [PrivacyTests.org](https://privacytests.org/) | <sup>[github](https://github.com/arthuredelstein/privacytests.org)</sup> - **h**ttps://privacytests.org/
@@ -39,7 +37,8 @@ These are tests that are not specifically for fingerprinting purposes, which you
 - [Firefox Storage Test](https://firefox-storage-test.glitch.me/) - **h**ttps://firefox-storage-test.glitch.me/
 - [HTML5](https://www.youtube.com/html5) - **h**ttps://www.youtube.com/html5
 - [HTML5 Test](https://html5test.com/) - **h**ttps://html5test.com/
-@@ -47,12 +48,10 @@ These are tests that are not specifically for fingerprinting purposes, which you
+- [IP/DNS Leak](https://ipleak.net/) - **h**ttps://ipleak.net/
+- [IP Duh](https://ipduh.com/anonymity-check/) - **h**ttps://ipduh.com/anonymity-check/
 - [IPv6 Leak](https://ipv6leak.com/) - **h**ttps://ipv6leak.com/
 - [Keyboard Events](https://w3c.github.io/uievents/tools/key-event-viewer.html) - **h**ttps://w3c.github.io/uievents/tools/key-event-viewer.html
    - [Hotkeys Testing](https://rawgit.com/jeresig/jquery.hotkeys/master/test-static-01.html) - **h**ttps://rawgit.com/jeresig/jquery.hotkeys/master/test-static-01.html
